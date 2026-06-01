@@ -6,7 +6,7 @@ Built with requests, typer, and rich.
 ---
 
 ## Project Structure
-
+```
 trading_bot/
 ├── bot/
 │   ├── __init__.py
@@ -21,7 +21,7 @@ trading_bot/
 ├── .env.example            # Template for API keys
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## Setup
